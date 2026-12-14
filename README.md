@@ -1,27 +1,87 @@
-# BrainQuest – Learn, Play & Level Up
-3D quiz-climbing game. Express + MongoDB backend that serves a Three.js client (plain JavaScript).
+# BrainQuest – Learn, Play & Level Up 🎮
 
-## Run locally
-Needs Node 20+ and MongoDB (local or Atlas).
+BrainQuest is an interactive 3D educational quiz-climbing game built using Three.js, JavaScript, Node.js, Express, and MongoDB.
 
-    npm install
-    cp .env.example .env    # then edit the values
-    npm run dev             # open http://localhost:4000
+Answer questions, earn XP and coins, overcome challenges, and climb higher levels while learning different subjects.
 
-## Environment variables
-- `MONGODB_URI`: MongoDB connection string
-- `JWT_SECRET`: long random string
-- `PORT`: optional, default 4000
+## 🚀 Tech Stack
 
-## Deploy (Render or Railway)
-Create a web service from this repo. Build command `npm install`, start command `npm start`.
-Add `MONGODB_URI` (from MongoDB Atlas, with the host allowed in Network Access) and `JWT_SECRET`.
-One service hosts both client and API, so Vercel is not needed.
+- **Frontend:** HTML, CSS, JavaScript, Three.js
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Authentication:** JWT
 
-## Included
-Register and login, six subjects, four difficulties, server-checked answers, timer, XP, coins,
-checkpoint, boss question, Bubble Pop (score is reported by the browser, capped at 40), leaderboard.
+## ✨ Features
 
-## Not yet built
-React/Vite client, multiplayer, friends and chat, other mini-games, missions, badges, skins,
-profile page, forgot password, tests.
+- 3D quiz-climbing gameplay
+- User registration and login
+- Six subjects and four difficulty levels
+- Server-validated answers
+- Timer-based challenges
+- XP and coin rewards
+- Checkpoints and boss questions
+- Bubble Pop mini-game
+- Leaderboard
+
+## 💻 Run Locally
+
+Requirements: Node.js 20+ and MongoDB (local or Atlas).
+
+```bash
+git clone https://github.com/codewithhussainbee/BrainQuest.git
+cd BrainQuest
+npm install
+```
+
+Create a `.env` file using `.env.example` and configure:
+
+```env
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_long_random_secret
+PORT=4000
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open: http://localhost:4000
+
+## ⚙️ Environment Variables
+
+| Variable | Description |
+|---|---|
+| MONGODB_URI | MongoDB connection string |
+| JWT_SECRET | Secret key for authentication |
+| PORT | Server port (default: 4000) |
+
+## 🌐 Deployment
+
+BrainQuest can be deployed using Render or Railway.
+
+- Build command: `npm install`
+- Start command: `npm start`
+- Configure MongoDB Atlas and environment variables.
+
+The Express server hosts both the frontend and API.
+
+## 🔮 Future Enhancements
+
+- React/Vite frontend
+- Multiplayer quiz battles
+- Friends and live chat
+- Additional mini-games
+- Missions, badges and skins
+- User profile page
+- Forgot password functionality
+- Automated testing
+
+## 📌 Project Status
+
+BrainQuest is actively under development. More features and improvements are planned.
+
+---
+
+**Learn Smart. Play Hard. Level Up!** 🚀
