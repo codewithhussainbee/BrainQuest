@@ -1,0 +1,62 @@
+{
+ "Mathematics": [
+  "What is 7 × 8?;56;54;48;64;7 groups of 8 make 56.",
+  "What is 25% of 80?;20;25;15;40;25% is one quarter.",
+  "Solve 3x + 5 = 20;5;3;15;8;3x = 15, so x = 5.",
+  "Area of a circle with radius 3?;9π;6π;3π;12π;Area is πr².",
+  "Derivative of x³?;3x²;x²;3x;x⁴/4;Power rule: nxⁿ⁻¹.",
+  "What is log₂ 32?;5;4;16;6;2⁵ = 32.",
+  "∫ 1/x dx equals?;ln|x| + C;x⁻² + C;1 + C;eˣ + C;The derivative of ln|x| is 1/x.",
+  "Determinant of [[2,1],[4,3]]?;2;10;-2;5;2×3 − 1×4 = 2."
+ ],
+ "C Programming": [
+  "Which function prints output?;printf;echo;print;cout;printf is declared in stdio.h.",
+  "Which symbol ends a statement?;Semicolon;Colon;Period;Comma;C statements end with ;",
+  "What is 7 / 2 with int operands?;3;3.5;4;2;Integer division drops the fraction.",
+  "First index of an array?;0;1;-1;Any;Arrays are zero-indexed.",
+  "What does &x give?;Address of x;Value of x;Size of x;A copy of x;& is the address-of operator.",
+  "Which allocates heap memory?;malloc;alloc_stack;new;create;malloc returns a heap block; free releases it.",
+  "sizeof(\"hello\") is?;6;5;4;8;The terminating null byte counts.",
+  "What does int (*p)[4] declare?;Pointer to an array of 4 ints;Array of 4 pointers;Function pointer;4 integers;Parentheses bind * to p first."
+ ],
+ "Python": [
+  "Which defines a function?;def;func;function;fn;Functions start with def.",
+  "Result of len([1,2,3])?;3;2;4;6;len counts the items.",
+  "Which type is immutable?;tuple;list;dict;set;Tuples cannot change after creation.",
+  "What is \"abc\"[::-1]?;cba;abc;c;An error;A step of −1 reverses the string.",
+  "What does yield create?;A generator;A list;A thread;A class;yield produces values lazily.",
+  "What is [x*x for x in range(3)]?;[0, 1, 4];[1, 4, 9];[0, 1, 2];[0, 2, 4];range(3) gives 0, 1, 2.",
+  "What does the GIL limit?;Parallel bytecode in threads;File size;Recursion depth;Imports;In standard CPython builds, one thread runs bytecode at a time.",
+  "Default argument values are evaluated?;Once, at definition;At every call;At import of caller;Never;This is why mutable defaults persist."
+ ],
+ "Java": [
+  "Entry point method?;main;start;run;init;Execution begins at main.",
+  "Which is a primitive type?;int;String;Integer;Array;int is not an object.",
+  "Keyword for inheritance?;extends;inherits;super;using;A class extends its parent.",
+  "Compare String contents with?;equals();==;=;same();== compares references.",
+  "Which collection rejects duplicates?;Set;List;Queue;ArrayList;A Set holds unique elements.",
+  "A final variable is?;Not reassignable;Always static;Private;Garbage collected;It can be assigned only once.",
+  "What does volatile guarantee?;Visibility across threads;Atomic increments;Locking;Faster access;It does not make ++ atomic.",
+  "Generic type information at runtime is?;Mostly erased;Fully kept;Encrypted;Duplicated;This is type erasure."
+ ],
+ "Web Development": [
+  "HTML tag for a link?;<a>;<link>;<href>;<url>;<a href> creates hyperlinks.",
+  "What styles a web page?;CSS;HTML;SQL;HTTP;CSS controls presentation.",
+  "Status code for Not Found?;404;200;500;301;404 means the resource is missing.",
+  "One-dimensional layout tool?;Flexbox;Grid;Float;Table;Flexbox lays out one axis.",
+  "What does await pause?;The async function;The whole browser;All timers;The server;Other code keeps running.",
+  "Which HTTP method is idempotent?;PUT;POST;CONNECT;PATCH;Repeating a PUT leaves the same state.",
+  "What does CORS control?;Cross-origin access;Password hashing;CSS order;Caching only;Servers state which origins may read responses.",
+  "Which runs first after sync code?;Promise callback;setTimeout 0;setInterval;Next frame;Microtasks run before timers."
+ ],
+ "General Knowledge": [
+  "Largest ocean?;Pacific;Atlantic;Indian;Arctic;The Pacific is the largest.",
+  "Capital of India?;New Delhi;Mumbai;Kolkata;Chennai;New Delhi is the capital.",
+  "The Red Planet?;Mars;Venus;Jupiter;Mercury;Iron oxide colours Mars.",
+  "Chemical symbol for gold?;Au;Ag;Gd;Go;From the Latin aurum.",
+  "Who proposed general relativity?;Einstein;Newton;Bohr;Darwin;Einstein published it in 1915.",
+  "India became a republic in?;1950;1947;1952;1949;The Constitution took effect on 26 January 1950.",
+  "SI unit of capacitance?;Farad;Henry;Tesla;Weber;Named after Faraday.",
+  "Deepest known ocean trench?;Mariana;Tonga;Java;Puerto Rico;It is in the western Pacific."
+ ]
+}
