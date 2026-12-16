@@ -2,6 +2,8 @@
 
 BrainQuest is an interactive 3D educational quiz-climbing game built using Three.js, JavaScript, Node.js, Express, and MongoDB.
 
+🚀 **Live Demo:** [Play BrainQuest](https://brainquest-api-oxsk.onrender.com)
+
 Answer questions, earn XP and coins, overcome challenges, and climb higher levels while learning different subjects.
 
 ## 🚀 Tech Stack
@@ -47,12 +49,12 @@ Start the development server:
 npm run dev
 ```
 
-Open: http://localhost:4000
+Open: [http://localhost:4000](http://localhost:4000)
 
 ## ⚙️ Environment Variables
 
-| Variable | Description |
-|---|---|
+| **Variable** | **Description** |
+| ------------ | --------------- |
 | MONGODB_URI | MongoDB connection string |
 | JWT_SECRET | Secret key for authentication |
 | PORT | Server port (default: 4000) |
@@ -85,3 +87,5 @@ BrainQuest is actively under development. More features and improvements are pla
 ---
 
 **Learn Smart. Play Hard. Level Up!** 🚀
+
+**Developed by Hussain Bee**
